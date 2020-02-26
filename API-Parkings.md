@@ -163,7 +163,7 @@ Creates a new parking for the company.
 | longitude | String| Parking longitude|
 | indoor | Boolean | Location of the parking (indoor or outdoor) |
 | handicap | Boolean| Indicates if the parking is accessible |
-| price | Int| Hourly rate of the parking |
+| price | Double | Hourly rate of the parking |
 
 ### Response Body
 
@@ -175,7 +175,7 @@ Creates a new parking for the company.
 
 ### Example
 ```
-POST/api/companies/Company1/parkings
+POST /api/companies/Company1/parkings
 
 {
     "code": "201",
@@ -204,3 +204,66 @@ POST/api/companies/Company1/parkings
 }
 ```
 
+## PATCH /companies/:name/parkings/:id
+
+### Description
+Updates the properties of a parking spot. 
+
+* **Resource URI**: /companies/:name/parkings/:id
+* **HTTP Req type**: PATCH
+* **Req Content Type**: application/x-www-form-urlencoded
+* **Res Content Type**: application/json
+
+### Path parameters
+
+| Parameter  | Type | Description |
+| ------------- | ------------- |------------- |
+| name  | String  | Name of the company that manages the parking spot |
+| id | Int | Id of the parking spot |
+
+### Request Body
+
+| Parameter  | Type | Description |
+| ------------- | ------------- |------------- |
+| price | Double | Hourly rate of the parking |
+| isUsable| Boolean| Indicates if the parking is currently usable|
+| isApproved| Boolean| Indicates whether the parking has been approved by the Municipality or not|
+
+### Response Body
+
+| HTTP Res Code | Structure | Description |
+| ------------- | ------------- |------------- |
+| 200 OK| <ul><li>Content</li><li>Message</li><li>Code</li></ul> | Resource has been successfully updated|
+| 404 Not found| <ul><li>Message</li><li>Code</li></ul> | The resource cannot be found |
+| 401 Unauthorized| <ul><li>Message</li><li>Code</li></ul> | Invalid or missing authorization token |
+
+### Example
+```
+PATCH /api/companies/Company1/parkings/45
+
+{
+    "code": "200",
+    "status": "success",
+    "message": "Resource successfully updated",
+    "content": {
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                13.067321,
+                43.142813
+            ]
+        },
+        "plate": null,
+        "handicap": false,
+        "indoor": false,
+        "price": 3,
+        "company": "Company1",
+        "isApproved": null,
+        "isUsable": null,
+        "_id": "5e56851a1ddc39111899206c",
+        "id": 45,
+        "city": "Camerino",
+        "address": "Via Madonna delle carceri, 41"
+    }
+}
+```
