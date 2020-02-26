@@ -1,5 +1,5 @@
   * [Home](https://github.com/morenagit/wikiTest/wiki/Home)
   * [Api Documentation](https://github.com/morenagit/wikiTest/wiki/Api-Documentation)
-    * [API Parkings](https://github.com/morenagit/wikiTest/wiki/API-Parkings)
-    * [API Parkings](https://github.com/morenagit/wikiTest/wiki/API-Bookings)
+    * [Parkings](https://github.com/morenagit/wikiTest/wiki/API-Parkings)
+    * [Bookings](https://github.com/morenagit/wikiTest/wiki/API-Bookings)
 
