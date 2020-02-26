@@ -1,6 +1,6 @@
 # Destination
 
-A parking represents a single parking spot owned by a parking company.
+A destination represents the closest available parking to the location provided by the driver.
 
 
 ## GET /destination
