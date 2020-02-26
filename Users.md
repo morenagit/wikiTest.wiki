@@ -52,6 +52,36 @@ Registers a new user
 
 | HTTP Res Code | Structure | Description |
 | ------------- | ------------- |------------- |
-| 200 OK| <ul><li>Token</li><li>Message</li><li>Code</li></ul> | User has been successfully registered. Returns the user’s authentication token |
+| 200 OK| <ul><li>Token</li><li>Message</li></ul> | User has been successfully registered. Returns the user’s authentication token |
 | 422 Unprocessable Entity | <ul><li>Message</li><li>Code</li></ul> | User already exists |
 
+## GET /users
+
+### Description
+Sends bearer token to return user’s data.
+
+* **Resource URI**: /users
+* **HTTP Req type**: GET
+* **Res Content Type**: application/json
+
+### Response Body
+
+| HTTP Res Code | Structure | Description |
+| ------------- | ------------- |------------- |
+| 200 OK| <ul><li>Content</li><li>Code</li></ul> | Returns user data |
+| 401 Unauthorized| <ul><li>Message</li><li>Code</li></ul> | Invalid or missing authorization token |
+
+### Example
+```
+GET /users
+
+{
+    "company": null,
+    "_id": "5dfe2a7fabe3ee3954e6935d",
+    "name": "Morena",
+    "surname": "Barboni",
+    "email": "morenaMunicipality@gmail.com",
+    "username": "morena",
+    "role": "Municipality",    
+}
+```
