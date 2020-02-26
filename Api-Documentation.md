@@ -14,7 +14,6 @@ The pick a park project comes with built in REST API that offer a simple interfa
 * POST /login - Web app user login
 * POST /users - Web app user registration
 
-
 ### Companies
 * GET /companies - Retrieve all companies data
 * GET /companies:name - Retrieve specific company data
@@ -27,3 +26,22 @@ The pick a park project comes with built in REST API that offer a simple interfa
 * POST /companies/:name/parkings - Create a new parking spot
 * DELETE /companies/:name/parkings/:id - Delete a parking spot
 * PATCH /companies/:name/parkings/:id - Updates properties of a parking spot
+
+### Bookings
+* POST /companies/:name/bookings - Create a new booking for a parking spot
+
+### Stops
+* GET /stops - Retrieve all the stops
+* PATCH /stops/:id - Updates properties of a stop
+
+### Stops simulation
+* POST /stops/start - Simulates driver arrival 
+* PATCH /stops/end - Simulates driver departure
+
+### Destination
+* GET /destination - Retrieves a parking according to the driver's destination
+
+### Notices
+* POST /notices - Creates a new notice
+
+
