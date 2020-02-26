@@ -21,7 +21,7 @@ Retrieves all the parking companies.
 
 ### Example
 ```
-GET /api/companies
+GET /companies
 
 {
     "code": "200",
@@ -82,7 +82,7 @@ Retrieves a specific parking company.
 
 ### Example
 ```
-GET /api/companies/Company1
+GET /companies/Company1
 
 {
     "code": "200",
@@ -137,7 +137,7 @@ Registers a new parking company.
 
 ### Example
 ```
-POST /api/companies
+POST /companies
 
 {
     "code": "201",
