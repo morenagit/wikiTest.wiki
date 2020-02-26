@@ -2,7 +2,6 @@
 
 The pick a park project comes with built in REST API that offer a simple interface to the different types of users and devices.
 
-
 ## Methods
 
 ### Drivers
@@ -20,7 +19,7 @@ The pick a park project comes with built in REST API that offer a simple interfa
 * POST /companies - Create a new company
 * DELETE /companies - Delete a new company
 
-### Parkings
+### [[Parkings|API Parkings]]
 * GET /companies/:name/parkings - Retrieve all the parking spots of a parking company
 * GET /companies/:name/parkings/:id - Retrieve a specific parking spot of a parking company
 * POST /companies/:name/parkings - Create a new parking spot
