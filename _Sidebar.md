@@ -1,5 +1,6 @@
   * [Home](https://github.com/morenagit/wikiTest/wiki/Home)
   * [Api Documentation](https://github.com/morenagit/wikiTest/wiki/Api-Documentation)
+    * [Companies](https://github.com/morenagit/wikiTest/wiki/API-Companies)
     * [Parkings](https://github.com/morenagit/wikiTest/wiki/API-Parkings)
     * [Bookings](https://github.com/morenagit/wikiTest/wiki/API-Bookings)
     * [Drivers](https://github.com/morenagit/wikiTest/wiki/API-Drivers)
