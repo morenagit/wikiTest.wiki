@@ -288,6 +288,6 @@ Deletes a parking spot.
 
 | HTTP Res Code | Structure | Description |
 | ------------- | ------------- |------------- |
-| 204 No Content| --- | Resource has been successfully deleted |
+| 204 No Content| | Resource has been successfully deleted |
 | 404 Not found| <ul><li>Message</li><li>Code</li></ul> | The resource cannot be found |
 | 401 Unauthorized| <ul><li>Message</li><li>Code</li></ul> | Invalid or missing authorization token |
