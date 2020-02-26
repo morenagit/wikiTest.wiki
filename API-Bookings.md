@@ -24,7 +24,7 @@ Creates a new booking for a specific parking spot and.
 | ------------- | ------------- |------------- |
 | parkingId| Int| Parking ID |
 | email| String| Email of the driver |
-| plate| String| License plate of driver’s vehicle |
+| plate| String| License plate of the driver’s vehicle |
 
 
 ### Response Body
