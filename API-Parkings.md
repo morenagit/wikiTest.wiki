@@ -78,3 +78,5 @@ Retrieves all the parking spots of a specific company.
     ]
 }
 ```
+
+## GET /companies/:name/parkings/:id
