@@ -240,6 +240,7 @@ Updates the properties of a parking spot.
 ### Example
 ```
 PATCH /api/companies/Company1/parkings/45
+price=3.0
 
 {
     "code": "200",
@@ -267,3 +268,26 @@ PATCH /api/companies/Company1/parkings/45
     }
 }
 ```
+
+## DELETE /companies/:name/parkings/:id
+### Description
+Deletes a parking spot. 
+
+* **Resource URI**: /companies/:name/parkings/:id
+* **HTTP Req type**: DELETE
+* **Res Content Type**: application/json
+
+### Path parameters
+
+| Parameter  | Type | Description |
+| ------------- | ------------- |------------- |
+| name  | String  | Name of the company that manages the parking spot |
+| id | Int | Id of the parking spot |
+
+### Response Body
+
+| HTTP Res Code | Structure | Description |
+| ------------- | ------------- |------------- |
+| 204 No Content| --- | Resource has been successfully deleted |
+| 404 Not found| <ul><li>Message</li><li>Code</li></ul> | The resource cannot be found |
+| 401 Unauthorized| <ul><li>Message</li><li>Code</li></ul> | Invalid or missing authorization token |
