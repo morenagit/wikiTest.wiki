@@ -107,7 +107,7 @@ Retrieves a parking spot of a specific company.
 
 ### Example
 ```
-GET /api/companies/Company1/parkings
+GET /api/companies/Company1/parkings/1
 {
     "code": "200",
     "status": "success",
