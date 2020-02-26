@@ -47,7 +47,7 @@ password=pass&phone=3663177645
 }
 ```
 
-## POST /driver
+## Driver registration
 
 ### Description
 Registers a new driver.
