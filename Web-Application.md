@@ -8,7 +8,10 @@ The web application side has been developed through the Mean stack architecture.
 * **A = Angular.js** is a client-side framework for building web apps based on the model–view–controller (MVC) architecture.
 * **N = Node.js** is a runtime environment which runs server-side web applications.
 
-The typical flow of request and responses in a MEAN stack web application takes place as follows:
+The typical flow of request and responses in a MEAN stack web application takes place as follows:&nbsp;
+
+[[/Images/MeanArchitecture.jpg|MEAN Architecture]]
+
 * The client makes a request, which is processed by AngularJS.
 * The request is forwarded to the NodeJS server.
 * ExpressJS makes the request to the database.
