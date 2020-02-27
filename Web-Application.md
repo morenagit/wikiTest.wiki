@@ -35,3 +35,22 @@ AngularJS is a browser-independent, open-source JavaScript framework. It is base
 ### NodeJS
 
 Node.js is a lightweight server-side platform to build fast and scalable web applications. This technology presents some fundamental advantages that make it perfect for IoT environments. First of all,  it is able to handle concurrent requests very quickly by applying the asynchronous event-driven I/O model. This means that the server never waits for an API to return data, but it moves on to the next request after calling the API. This is perfect for distributed real-time applications and IoT scenarios characterized by a heavy flow of data, which must be processed in real time. Moreover, a NodeJS server executes code fast improving performance, and can handle a large number of client requests. It can also expose APIs to allow the interaction with physical sensors. 
+
+### ExpressJS
+
+ExpressJs is a  lightweight server framework that provides additional features to extend server-side coding. It is mainly used for managing routing, handling HTTP requests and simplifying the definition of REST APIs. Express allows us to define a middleware to respond to RESTful requests.
+
+## Database
+### MongoDB
+
+MongoDB is a NoSQL open-source, cross-platform database. It features  Document Oriented Storage, which means that data is stored in the form of JSON-like documents.
+**Mongoose** is an ODM (Object Data Modeling) library for MongoDB. It allows us to easily define objects by means of a schema that is mapped to a MongoDB document. A mongoose schema defines the structure of the document, while a model creates an instance of a document from a schema. 
+
+The main advantages of using MongoDB are: 
+
+* **Flexible Models**: MongoDB has a schema-less structure, meaning that the structure of the documents can vary. This speeds up application development.
+* **Geospatial support**: MongoDB supports query operations on geospatial data. The database schemas support the storage of location data as GeoJSON objects. This allows us to perform a set of geospatial queries on these objects. 
+* **Scalability**
+* **High Performance**
+* **Built for the cloud**
+
