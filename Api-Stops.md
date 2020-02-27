@@ -111,7 +111,7 @@ PATCH /stop/5e30185521d84707a4195b39
 
 # Stops simulation
 
-The stops simulation APIs allow to simulate the arrival and departure of a driver.
+The stops simulation APIs allow to simulate the arrival and departure of a driver. When a vehicle parks, the sensor detects the plate number and checks for a booking. If there are no bookings, the stop is considered invalid.
 
 ## Stop start
 ### Description
@@ -166,7 +166,7 @@ POST /stop/start
 ## Stop end
 
 ### Description
-Simulates a driver leaving a parking spot.
+Simulates a driver leaving a parking spot. When the driver leaves, the corresponding stop document is updated with the departure timestamp, and the total cost is calculated.
 
 * **Resource URI**: /stops/end
 * **HTTP Req type**: PATCH
