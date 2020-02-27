@@ -19,3 +19,12 @@ The typical flow of request and responses in a MEAN stack web application takes 
 * ExpressJS sends a response to NodeJS.
 * AngularJS receives the response from the server-side, and displays the result to the user.
 
+## Cient side
+### AngularJS
+
+AngularJS is a browser-independent, open-source JavaScript framework. It is based on the MVC (Model View Controller) architectural pattern. MVC allows to split the application’s logical units into three interconnected elements, in order to separate the different responsibilities.
+* **Model**: it’s responsible for managing application data. All the data is fetched from the server through the model. Whenever a user is interacting with the view,  the data being displayed will be coming from the model.
+* **View**: displays data to the end user. It represents the interface that the users interacts with. The presentation is triggered by the controller, and changes according to the model.
+* **Controller**: it’s the code that determines how the model and the view interact. The business logic resides in the controller, as it performs the actions that control the behaviour of the application.
+
+[[/Images/AngularMVC.jpg|Angular MVC | width=80]]
