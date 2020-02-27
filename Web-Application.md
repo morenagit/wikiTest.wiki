@@ -27,4 +27,11 @@ AngularJS is a browser-independent, open-source JavaScript framework. It is base
 * **View**: displays data to the end user. It represents the interface that the users interacts with. The presentation is triggered by the controller, and changes according to the model.
 * **Controller**: it’s the code that determines how the model and the view interact. The business logic resides in the controller, as it performs the actions that control the behaviour of the application.
 
-[[/Images/AngularMVC.jpg|Angular MVC | width=80]]
+<p align="center">
+<img align="center" width="800px" src="https://github.com/morenagit/wikiTest/wiki/Images/AngularMVC.jpg">
+</p>
+
+## Server side
+### NodeJS
+
+Node.js is a lightweight server-side platform to build fast and scalable web applications. This technology presents some fundamental advantages that make it perfect for IoT environments. First of all,  it is able to handle concurrent requests very quickly by applying the asynchronous event-driven I/O model. This means that the server never waits for an API to return data, but it moves on to the next request after calling the API. This is perfect for distributed real-time applications and IoT scenarios characterized by a heavy flow of data, which must be processed in real time. Moreover, a NodeJS server executes code fast improving performance, and can handle a large number of client requests. It can also expose APIs to allow the interaction with physical sensors. 
